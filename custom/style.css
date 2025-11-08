@@ -1,0 +1,165 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Source Code Pro;
+}
+/* --------------------- */
+/*     HEADER STYLE      */
+/* --------------------- */
+header {
+  height: 80px;
+  background-color: #fff;
+  position: relative;
+}
+
+header .left {
+  width: 50%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+}
+header .logo {
+  width: 15%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+}
+header .logo img {
+  display: block;
+  width: 50px;
+  margin: 20px auto;
+}
+header .left .menu {
+  width: 85%;
+  height: 100%;
+  position: absolute;
+  right: 0;
+}
+header .left .menu li {
+  display: inline-block;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 30px 5px;
+}
+header .left .menu ul :hover {
+  background-color: #04aa6d;
+  color: #fff;
+}
+
+header .right {
+  width: 50%;
+  height: 100%;
+  position: absolute;
+  right: 0;
+  direction: rtl;
+}
+header .right ul li {
+  display: inline-block;
+  font-weight: bold;
+  font-size: 18px;
+  padding: 30px 15px;
+}
+header .right ul .login {
+  background-color: #04aa6d;
+  border-radius: 40px;
+  color: #fff;
+  padding: 10px 30px;
+}
+header .right ul .head-menu {
+  padding: 10px;
+}
+header .right ul .head-menu:hover {
+  background-color: #04aa6d;
+  border-radius: 40px;
+  color: #fff;
+  padding: 10px;
+}
+header .right ul .icon :hover {
+  color: #04aa6d;
+}
+header .right ul .login:hover {
+  background-color: #069d66;
+}
+
+/* --------------------- */
+/*      MAIN STYLE       */
+/* --------------------- */
+main {
+  height: 550px;
+  background-color: #282a35;
+  position: relative;
+}
+main .left {
+  width: 50%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  padding-top: 100px;
+  text-align: center;
+}
+.title {
+  font-size: 110px;
+  font-weight: bolder;
+  color: #fff;
+}
+.desc {
+  font-weight: bold;
+  font-size: 19px;
+  margin-top: 10px;
+  color: #fff;
+}
+.btn1,
+.btn2 {
+  width: 200px;
+  padding: 10px 25px;
+  margin: 20px auto;
+  border-radius: 30px;
+}
+.btn1 {
+  color: #fff;
+  background-color: #04aa6d;
+}
+.btn1:hover {
+  background-color: #069d66;
+}
+.btn2 {
+  background-color: #fff;
+}
+.btn2:hover {
+  background-color: #d4d2d2;
+}
+main .right {
+  width: 50%;
+  height: 100%;
+  position: absolute;
+  right: 0;
+}
+.container {
+  width: 580px;
+  height: 430px;
+  background-color: #e7e9eb;
+  margin: 90px auto;
+  border-radius: 7px;
+  padding: 30px 15px;
+}
+.code-box {
+  width: 540px;
+  height: 270px;
+  background-color: #fff;
+  margin: 20px auto;
+  border-left: 5px solid #04aa6d;
+  padding: 10px;
+}
+.btn3 {
+  width: 200px;
+  padding: 10px 25px;
+  color: #fff;
+  background-color: #04aa6d;
+  border-radius: 30px;
+}
+.btn3:hover {
+  background-color: #069d66;
+}
